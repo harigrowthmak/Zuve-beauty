@@ -1,37 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ZUVĒ Beauty - Shopify Theme
 
-## Getting Started
+This is a custom Shopify Theme converted from the original Next.js application. It uses Liquid, vanilla JavaScript, and standard CSS.
 
-First, run the development server:
+## Structure
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **layout/**: `theme.liquid` - The main HTML shell.
+- **templates/**: JSON templates for pages (index.json, product.json).
+- **sections/**: Reusable UI components (Header, Hero, Footer, etc.).
+- **snippets/**: Small reusable bits (Icons, Product Cards).
+- **assets/**: `theme.css` (Design System) and `theme.js` (Interactions).
+- **config/**: `settings_schema.json` - Theme editor settings.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1.  **Install Shopify CLI**: `npm install -g @shopify/cli @shopify/theme`
+2.  **Run Locally**: `shopify theme dev`
+3.  **Deploy**: `shopify theme push`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Design System
 
-## Learn More
+Colors and fonts are defined in `assets/theme.css` as CSS variables, mapped from the original Tailwind configuration.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Primary: `--glamour-dark` (#1A1A1A)
+- Accent: `--glamour-gold` (#9B7F5A)
+- Background: `--glamour-beige` (#F9F5F0)
 # Zuve-beauty
